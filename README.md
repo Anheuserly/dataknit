@@ -18,6 +18,19 @@ npm run build
 npm start
 ```
 
+## Cloudflare deployment
+
+This project is configured for Cloudflare Workers through OpenNext.
+
+Use these Cloudflare build settings:
+
+```bash
+Build command: npm run cf:build
+Deploy command: npm run cf:deploy
+```
+
+The plain `npm run build` command only creates the normal Next.js production build. For Cloudflare, `npm run cf:build` runs the Next.js build and then generates the `.open-next/worker.js` bundle used by `wrangler.jsonc`.
+
 ## Included surfaces
 
 - Marketing homepage and pricing
